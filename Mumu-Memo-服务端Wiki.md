@@ -1,0 +1,1 @@
+技术采用：[FastAPI](https://fastapi.tiangolo.com/)，通过HTTP/HTTPS进行通信。
